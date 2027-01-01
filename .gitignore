@@ -2,6 +2,11 @@
 分数计算器配置.json
 config.json
 *.log
+.storage_dir
+
+# 导出的备份 / 记录（如保存在项目目录内）
+分数计算器备份_*.json
+评分记录_*.csv
 
 # 虚拟环境与打包产物
 venv/
@@ -12,12 +17,14 @@ dist/
 *.pyd
 *.pyc
 __pycache__/
+.pytest_cache/
 
 # PyInstaller 自动生成的 spec（仓库内使用 ScoreCalculator.spec）
 分数计算器.spec
 
-# 临时文件与编辑器/工具内部目录
+# 临时文件与工具内部目录
 _preview*.png
+_vis*.png
 _test_*/
-.pytest_cache/
+_vis_*/
 .workbuddy/
