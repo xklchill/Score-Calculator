@@ -1,0 +1,23 @@
+# 运行时数据（评分记录等），不上传
+分数计算器配置.json
+config.json
+*.log
+
+# 虚拟环境与打包产物
+venv/
+.venv/
+build/
+dist/
+*.exe
+*.pyd
+*.pyc
+__pycache__/
+
+# PyInstaller 自动生成的 spec（仓库内使用 ScoreCalculator.spec）
+分数计算器.spec
+
+# 临时文件与编辑器/工具内部目录
+_preview*.png
+_test_*/
+.pytest_cache/
+.workbuddy/
